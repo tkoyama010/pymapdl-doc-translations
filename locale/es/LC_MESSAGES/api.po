@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ansys-mapdl-core 0.74.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 13:02+0000\n"
+"POT-Creation-Date: 2026-12-22 05:37+0000\n"
 "PO-Revision-Date: 2024-05-21 13:45+0000\n"
 "Language-Team: Spanish (https://app.transifex.com/tkoyama010/teams/192978/es/)\n"
 "MIME-Version: 1.0\n"
@@ -59,6 +59,8 @@ msgstr ""
 #: ansys.mapdl.core._mapdl_core.files._CoreFileMixin.list_files:24
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
 #: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.open_gui:36
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
+#: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:41
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/arrays.pydocstring of
 #: ansys.mapdl.core._mapdl_extended.arrays._ExtendedArrayMixin.get_array:82
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/arrays.pydocstring of
@@ -88,6 +90,8 @@ msgstr ""
 #: ansys.mapdl.core._mapdl_extended.values._ExtendedValueMixin.get_etable:60
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/values.pydocstring of
 #: ansys.mapdl.core._mapdl_extended.values._ExtendedValueMixin.get_value:66
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
+#: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.exit:44
 #: ../../pymapdl/src/ansys/mapdl/core/cli/check.pydocstring of
 #: ansys.mapdl.core.cli.check.check:30
 #: ../../pymapdl/src/ansys/mapdl/core/cli/check.pydocstring of
@@ -285,8 +289,6 @@ msgstr ""
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.download:56
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.download_result:30
-#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
-#: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.exit:44
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.get_variable:47
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
@@ -1014,6 +1016,8 @@ msgstr ""
 #: of ansys.mapdl.core._commands.session.run_controls.RunControls.cwd:20
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
 #: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:39
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
+#: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:30
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/arrays.pydocstring of
 #: ansys.mapdl.core._mapdl_extended.arrays._ExtendedArrayMixin.get_array:67
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/plotting_commands.pydocstring
@@ -1024,6 +1028,8 @@ msgstr ""
 #: ansys.mapdl.core._mapdl_extended.plotting_commands._ExtendedPlottingCommandsMixin.lplot:48
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/values.pydocstring of
 #: ansys.mapdl.core._mapdl_extended.values._ExtendedValueMixin.get_etable:51
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
+#: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.exit:21
 #: ../../pymapdl/src/ansys/mapdl/core/component.pydocstring of
 #: ansys.mapdl.core.component.ComponentManager:17
 #: ../../pymapdl/src/ansys/mapdl/core/information.pydocstring of
@@ -1058,8 +1064,6 @@ msgstr ""
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.channel_state:19
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.download:41
-#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
-#: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.exit:21
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.get_esol:45
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
@@ -1587,30 +1591,30 @@ msgid "ansys.mapdl.core.Mapdl.exit"
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
-#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
-#: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.exit:2
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
+#: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.exit:2
 msgid "Exit MAPDL."
 msgstr ""
 
-#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
-#: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.exit:5
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
+#: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.exit:5
 msgid "Save the database on exit.  The default is ``False``."
 msgstr ""
 
-#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
-#: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.exit:7
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
+#: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.exit:7
 msgid "Override any environment variables that may inhibit exiting MAPDL."
 msgstr ""
 
-#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
-#: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.exit:22
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
+#: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.exit:22
 msgid ""
 "If Mapdl didn't start the instance, then MAPDL is kept alive unless "
 "``force=True``."
 msgstr ""
 
-#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
-#: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.exit:25
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
+#: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.exit:25
 msgid ""
 "If ``PYMAPDL_START_INSTANCE`` is set to ``False`` (generally set in remote "
 "testing or documentation build), then MAPDL is kept alive. Override this "
@@ -1618,8 +1622,8 @@ msgid ""
 "your local environment."
 msgstr ""
 
-#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
-#: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.exit:30
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
+#: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.exit:30
 msgid ""
 "On every path where MAPDL itself is left running (the ones above, an "
 "instance that has already exited, or an instance built while "
@@ -1630,8 +1634,8 @@ msgid ""
 "and resume driving the same MAPDL session."
 msgstr ""
 
-#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
-#: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.exit:39
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
+#: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.exit:39
 msgid ""
 "If ``Mapdl.finish_job_on_exit`` is set to ``True`` and there is a valid "
 "JobID in ``Mapdl.jobid``, then the SLURM job will be canceled."
@@ -12592,18 +12596,18 @@ msgid "ansys.mapdl.core.Mapdl.kill\\_job"
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
-#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
-#: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.kill_job:2
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
+#: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.kill_job:2
 msgid "Kill an HPC job"
 msgstr ""
 
-#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
-#: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.kill_job:4
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
+#: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.kill_job:4
 msgid "Kill a job given its identifier."
 msgstr ""
 
-#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
-#: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.kill_job:6
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
+#: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.kill_job:6
 msgid "Job ID."
 msgstr ""
 
@@ -12611,14 +12615,14 @@ msgstr ""
 #: ansys.mapdl.core._mapdl_core.logging._CoreLoggingMixin.open_apdl_log:22
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/logging.pydocstring of
 #: ansys.mapdl.core._mapdl_core.logging._CoreLoggingMixin.set_log_level:22
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
+#: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.kill_job:25
 #: ../../pymapdl/src/ansys/mapdl/core/cli/helpers.pydocstring of
 #: ansys.mapdl.core.cli.helpers.silence_logging:31
 #: ../../pymapdl/src/ansys/mapdl/core/component.pydocstring of
 #: ansys.mapdl.core.component.ComponentManager.select:27
 #: ../../pymapdl/src/ansys/mapdl/core/launcher/connection.pydocstring of
 #: ansys.mapdl.core.launcher.connection.close_all_local_instances:33
-#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
-#: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.kill_job:25
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/ansys/tools/common/path/path.pydocstring
 #: of ansys.tools.common.path.path.change_default_ansys_path:22
 msgid ""
@@ -12742,7 +12746,7 @@ msgid "Listing of errors written in JOBNAME.err"
 msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
-#: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:11
+#: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:15
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.list_error_file:8
 msgid ""
@@ -13729,22 +13733,60 @@ msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
 #: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:5
-msgid "Name of or path to the screenshot file. The default is ``None``."
+msgid ""
+"Name of or path to the screenshot file. The default is ``None``, in which "
+"case the screenshot is displayed instead of saved."
 msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
-#: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:12
+#: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:9
+msgid ""
+"File stem used when ``savefig`` is ``True`` or a directory. The default is "
+"``\"mapdl_screenshot\"``."
+msgstr ""
+
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
+#: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:16
 msgid ""
 "Returns the file name if ``savefig`` is provided. Otherwise, it returns "
 "None."
 msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
-#: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:17
+#: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:21
+msgid ""
+":raises :obj:`MapdlRuntimeError`: If MAPDL does not report writing a PNG "
+"file, for example because"
+msgstr ""
+
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
+#: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:22
+msgid "the graphics device is not ``FULL``."
+msgstr ""
+
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
+#: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:23
 msgid ""
 ":raises :obj:`FileNotFoundError`: If the path given in the ``savefig`` "
 "parameter is not found or is not consistent. :raises :obj:`ValueError`: If "
 "given a wrong type for the ``savefig`` parameter."
+msgstr ""
+
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
+#: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:31
+msgid ""
+"MAPDL display commands without a PyVista equivalent, such as ``PLDISP``, "
+"retrieve their image the same way. Each call runs two ``/SHOW`` commands, "
+"lists the working directory, and reads the image, plus a download when MAPDL"
+" is remote. To skip this cost, run the commands in "
+":attr:`Mapdl.non_interactive <ansys.mapdl.core.Mapdl.non_interactive>` and "
+"read :attr:`Mapdl.last_response <ansys.mapdl.core.Mapdl.last_response>` "
+"afterwards, or pass ``mute=True`` if you need no output at all."
+msgstr ""
+
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
+#: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:42
+msgid "Save the current display to a PNG file."
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.selector.rst:2
@@ -19413,7 +19455,7 @@ msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/launcher/models.pydocstring of
 #: ansys.mapdl.core.launcher.models.LaunchConfig:34
-msgid "Whether to override existing instance on same port"
+msgid "Whether to delete the lock file at the run location before launching"
 msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/launcher/models.pydocstring of

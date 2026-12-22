@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ansys-mapdl-core 0.74.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 04:00+0000\n"
+"POT-Creation-Date: 2026-12-22 05:37+0000\n"
 "PO-Revision-Date: 2024-05-21 13:45+0000\n"
 "Language-Team: Spanish (https://app.transifex.com/tkoyama010/teams/192978/es/)\n"
 "MIME-Version: 1.0\n"
@@ -3165,12 +3165,12 @@ msgid "MAPDL command"
 msgstr ""
 
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1153
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1247
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1253
 msgid "Interactive"
 msgstr ""
 
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1153
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1247
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1253
 msgid "Non-interactive"
 msgstr ""
 
@@ -3179,7 +3179,7 @@ msgid "Direct run"
 msgstr ""
 
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1153
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1247
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1253
 msgid "Notes"
 msgstr ""
 
@@ -3212,11 +3212,16 @@ msgstr ""
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1191
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1193
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1195
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1249
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1251
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1253
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1197
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1199
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1201
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1255
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1257
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1259
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1261
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1263
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1265
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1267
 msgid "|:x:| Not available"
 msgstr ""
 
@@ -3234,6 +3239,8 @@ msgstr ""
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1185
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1187
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1189
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1193
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1199
 msgid "|:white_check_mark:| Works"
 msgstr ""
 
@@ -3249,7 +3256,7 @@ msgstr ""
 
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1157
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1161
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1195
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1201
 msgid "|:exclamation:| MAPDL shows a warning"
 msgstr ""
 
@@ -3401,45 +3408,80 @@ msgid ""
 msgstr ""
 
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1191
-msgid "``/BATCH``"
+msgid "``*DPF``"
 msgstr ""
 
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1191
-msgid "|:exclamation:| Ignored by MAPDL."
+msgid "|:white_check_mark:| Works (see notes)"
 msgstr ""
 
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1191
-msgid "It does not make sense in a PyMAPDL session."
+msgid ""
+"Only works after ``*PLUG,LOAD,PluginDPF`` (see :ref:`plugin manager "
+"<ref_plugin_user_guide>`). Otherwise, MAPDL shows a warning."
 msgstr ""
 
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1193
-msgid "``/EOF``"
-msgstr ""
-
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1193
-msgid "|:x:| PyMAPDL shows an exception"
+msgid "``*PLUG``"
 msgstr ""
 
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1193
 msgid ""
+"Use ``mapdl.plugins`` (:class:`ansPlugin "
+"<ansys.mapdl.core.plugin.ansPlugin>`, see :ref:`plugin manager "
+"<ref_plugin_user_guide>`) to manage plugins."
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1195
+msgid "``/BATCH``"
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1195
+msgid "|:exclamation:| Ignored by MAPDL."
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1195
+msgid "It does not make sense in a PyMAPDL session."
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1197
+msgid "``/EOF``"
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1197
+msgid "|:x:| PyMAPDL shows an exception"
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1197
+msgid ""
 "To stop the server, use :func:`mapdl.exit() <ansys.mapdl.core.Mapdl.exit>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1195
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1199
+msgid "``C***``"
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1199
+msgid ""
+"Writes a comment line to the output. In Python, use :meth:`mapdl.com() "
+"<ansys.mapdl.core.Mapdl.com>`, which also substitutes ``%`` parameters."
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1201
 msgid "``UNDO``"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1195
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1201
 msgid "It does not undo any command."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1200
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1206
 msgid ""
 "**Interactive** means there is a method, such as the :func:`Mapdl.prep7() "
 "<ansys.mapdl.core.Mapdl.prep7>` method."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1202
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1208
 msgid ""
 "**Non-interactive** means it is run inside a :attr:`Mapdl.non_interactive "
 "<ansys.mapdl.core.Mapdl.non_interactive>` context block, the "
@@ -3448,7 +3490,7 @@ msgid ""
 " For example:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1213
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1219
 msgid ""
 "**Direct run** means that the :func:`mapdl.run() "
 "<ansys.mapdl.core.Mapdl.run>` method is used to run the MAPDL command. An "
@@ -3456,14 +3498,14 @@ msgid ""
 "method."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1218
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1224
 msgid ""
 "Note that running these commands with the :func:`mapdl.run() "
 "<ansys.mapdl.core.Mapdl.run>` method does not cause MAPDL to exit. However, "
 "it might raise exceptions."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1222
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1228
 msgid ""
 "These MAPDL commands can also be executed using the :func:`mapdl.input() "
 "<ansys.mapdl.core.Mapdl.input>` method or the :func:`mapdl.input_strings() "
@@ -3471,174 +3513,208 @@ msgid ""
 "as running them in a normal batch MAPDL session."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1232
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1238
 msgid "Unsupported \"interactive\" commands"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1234
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1240
 msgid ""
 "The following commands can be only run in non-interactive mode (inside a "
 ":attr:`Mapdl.non_interactive <ansys.mapdl.core.Mapdl.non_interactive>` block"
 " or using the :func:`mapdl.input() <ansys.mapdl.core.Mapdl.input>` method)."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1238
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1244
 msgid ""
 "Table-2_ provides comprehensive information on the \"interactive\" commands "
 "that are unsupported."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1244
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1250
 msgid "**Table 2. Non-interactive only commands.**"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1247
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1253
 msgid "Direct Run"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1249
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1255
 msgid "``*CREATE``"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1249
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1251
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1253
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1255
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1257
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1259
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1261
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1263
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1265
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1267
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1269
 msgid "|:white_check_mark:| Available"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1249
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1251
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1253
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1255
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1257
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1259
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1261
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1263
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1269
 msgid ""
 "|:exclamation:| Only in :attr:`Mapdl.non_interactive "
 "<ansys.mapdl.core.Mapdl.non_interactive>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1249
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1255
 msgid "It is recommended to create Python functions instead."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1251
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1257
 msgid "``CFOPEN``"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1251
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1253
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1257
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1259
 msgid "It is recommended to use Python functions such as ``open``."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1253
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1259
 msgid "``CFCLOSE``"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1255
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1261
 msgid "``*VWRITE``"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1255
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1257
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1261
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1263
 msgid ""
 "If you are working in a local session, it is recommended you use Python "
 "function such as ``open``."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1257
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1263
 msgid "``*MWRITE``"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1259
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1265
+msgid "``*PYTHON``"
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1265
+msgid ""
+"|:x:| Breaks the session. Only in :attr:`Mapdl.non_interactive "
+"<ansys.mapdl.core.Mapdl.non_interactive>`"
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1265
+msgid ""
+"Send the whole ``*PYTHON`` to ``*ENDPY`` block, or run the Python code in "
+"your session instead."
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1267
+msgid "``*ENDPY``"
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1267
+msgid ""
+"|:x:| PyMAPDL shows an exception. Only in :attr:`Mapdl.non_interactive "
+"<ansys.mapdl.core.Mapdl.non_interactive>`"
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1267
+msgid ""
+"Closes a ``*PYTHON`` block. On its own, MAPDL shows a warning and ignores "
+"it."
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1269
 msgid "``LSWRITE``"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1259
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1269
 msgid ""
 "|:white_check_mark:| Available (Internally running in "
 ":attr:`Mapdl.non_interactive <ansys.mapdl.core.Mapdl.non_interactive>`)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1265
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1275
 msgid "Environment variables"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1267
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1277
 msgid ""
 "There are several PyMAPDL-specific environment variables that can be used to"
 " control the default behavior of PyMAPDL or launching MAPDL."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1270
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1280
 msgid ""
 "These environment variables do not have priority over the arguments given in"
 " the corresponding functions. Consider this command:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1279
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1289
 msgid ""
 "This command launches an MAPDL instance on port 60053 because the ``port`` "
 "argument has priority over the :envvar:`PYMAPDL_PORT` environment variable. "
 "The following table describes all arguments."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1285
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1295
 msgid ":envvar:`PYMAPDL_START_INSTANCE`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1285
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1295
 msgid ""
 "Override the behavior of the :func:`ansys.mapdl.core.launcher.launch_mapdl` "
 "function to only attempt to connect to existing instances of PyMAPDL. "
 "Generally used in combination with ``PYMAPDL_PORT``."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1291
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1300
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1309
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1318
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1333
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1301
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1310
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1319
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1328
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1343
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1353
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1377
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1392
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1363
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1387
 #: ../../pymapdl/doc/source/user_guide/mapdl.rst:1402
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1419
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1412
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1429
 msgid "**Example:**"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1298
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1308
 msgid ":envvar:`PYMAPDL_PORT`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1298
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1308
 msgid "Default port for PyMAPDL to connect to."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1307
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1317
 msgid ":envvar:`PYMAPDL_IP`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1307
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1317
 msgid "Default IP for PyMAPDL to connect to."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1316
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1326
 msgid ":envvar:`PYMAPDL_NPROC`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1316
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1326
 msgid "Default number of cores for MAPDL to use."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1325
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1335
 msgid ":envvar:`ANSYSLMD_LICENSE_FILE`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1325
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1335
 msgid ""
 "License file or IP address with port in the format ``PORT@IP``. Do not "
 "confuse with the ``IP`` and ``PORT`` where the MAPDL instance is running, "
@@ -3646,64 +3722,64 @@ msgid ""
 "This is helpful for supplying licensing for Docker."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1340
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1350
 msgid ":envvar:`PYMAPDL_MAPDL_EXEC`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1340
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1350
 msgid "Executable path from where to launch MAPDL instances."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1350
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1360
 msgid ":envvar:`PYMAPDL_MAPDL_VERSION`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1350
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1360
 msgid ""
 "Default MAPDL version to launch in case there are several versions "
 "availables."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1360
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1370
 msgid ":envvar:`PYMAPDL_RUNNING_ON_HPC`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1360
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1370
 msgid ""
 "With this environment variable set to ``FALSE``, you can avoid PyMAPDL from "
 "detecting that it is running on a SLURM HPC cluster."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1363
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1373
 msgid ":envvar:`PYMAPDL_MAX_MESSAGE_LENGTH`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1363
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1373
 msgid ""
 "Maximum gRPC message length. If your connection terminates when running "
 "PRNSOL or NLIST, raise this. In bytes, defaults to 256 MB."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1368
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1378
 msgid "Only for developing purposes."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1370
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1380
 msgid ":envvar:`PYMAPDL_GRPC_TRANSPORT`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1370
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1380
 msgid ""
 "gRPC transport mode used by PyMAPDL. Accepted values: ``insecure``, ``uds``,"
 " ``wnua``, ``mtls``. Takes precedence over "
 ":envvar:`ANSYS_MAPDL_GRPC_TRANSPORT`. See :ref:`ref_tls_guide`."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1384
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1394
 msgid ":envvar:`ANSYS_MAPDL_GRPC_TRANSPORT`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1384
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1394
 msgid ""
 "Alias for :envvar:`PYMAPDL_GRPC_TRANSPORT`. Used when the transport mode "
 "should be set at the Ansys product level rather than per PyMAPDL "
@@ -3711,21 +3787,21 @@ msgid ""
 "precedence and this variable is ignored. See :ref:`ref_tls_guide`."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1399
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1409
 msgid ":envvar:`ANSYS_MAPDL_UDS_PATH`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1399
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1409
 msgid ""
 "Path to the Ansys MAPDL Unix Domain Socket (UDS) directory. MAPDL creates or"
 " looks for the UDS file in this directory."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1409
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1419
 msgid ":envvar:`ANSYS_GRPC_CERTIFICATES`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1409
+#: ../../pymapdl/doc/source/user_guide/mapdl.rst:1419
 msgid ""
 "Ansys products default environment variable. Path to the directory "
 "containing the mTLS certificates. PyMAPDL requires ``ca.crt``, "
@@ -4434,10 +4510,47 @@ msgid ""
 msgstr ""
 
 #: ../../pymapdl/doc/source/user_guide/plotting.rst:152
-msgid "Plotting keyword options"
+msgid "MAPDL display commands without a PyVista equivalent"
 msgstr ""
 
 #: ../../pymapdl/doc/source/user_guide/plotting.rst:153
+msgid ""
+"Display commands such as ``PLNSOL``, ``PLDISP``, ``PLVECT``, ``PLPATH``, "
+"``MPPLOT``, ``*VPLOT`` and ``/REPLOT`` have no PyVista equivalent, so they "
+"always use the MAPDL graphics backend. These methods show the image that "
+"MAPDL writes and return ``None``. If you pass ``savefig``, they save the "
+"image and return its path. MAPDL's text output from the command remains "
+"available in the :attr:`Mapdl.last_response "
+"<ansys.mapdl.core.Mapdl.last_response>` attribute."
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/plotting.rst:166
+msgid ""
+"Retrieving the image takes extra work for each command: two ``/SHOW`` calls,"
+" a directory listing, and an image read, plus a file download when MAPDL "
+"runs on a remote machine. To skip this work, for example in a loop, use one "
+"of these options:"
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/plotting.rst:171
+msgid ""
+"Run the commands inside the :attr:`Mapdl.non_interactive "
+"<ansys.mapdl.core.Mapdl.non_interactive>` context. The commands return "
+"``None``, and MAPDL's text output for the whole block is in the "
+":attr:`Mapdl.last_response <ansys.mapdl.core.Mapdl.last_response>` attribute"
+" after the block."
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/plotting.rst:176
+msgid ""
+"Pass ``mute=True`` when you need neither the image nor the text output."
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/plotting.rst:180
+msgid "Plotting keyword options"
+msgstr ""
+
+#: ../../pymapdl/doc/source/user_guide/plotting.rst:181
 msgid ""
 "When ``graphics_backend=GraphicsBackend.PYVISTA``, which is the default, all"
 " MAPDL plotting methods allow you to enter in additional keyword arguments "
@@ -4445,30 +4558,30 @@ msgid ""
 "screenshot of an area plot or element plot with this code:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/plotting.rst:163
+#: ../../pymapdl/doc/source/user_guide/plotting.rst:191
 msgid ""
 "You can also control the camera position with ``cpos`` when you want to view"
 " from a standard viewing direction. This code shows how to view the XY plane"
 " with ``cpos='xy'``."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/plotting.rst:171
+#: ../../pymapdl/doc/source/user_guide/plotting.rst:199
 msgid ""
 "For all general plotting options, see the "
 ":class:`ansys.mapdl.core.plotting.visualizer.MapdlPlotter` class."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/plotting.rst:176
+#: ../../pymapdl/doc/source/user_guide/plotting.rst:204
 msgid "Plotting boundary conditions"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/plotting.rst:179
+#: ../../pymapdl/doc/source/user_guide/plotting.rst:207
 msgid ""
 "This feature is beta so its functionalities and stability are limited. See "
 "the documentation regarding the allowed boundary conditions and targets."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/plotting.rst:183
+#: ../../pymapdl/doc/source/user_guide/plotting.rst:211
 msgid ""
 "It is possible to plot the boundary conditions applied on the model by "
 "specifying ``plot_bc=True`` in plotting functions. For example, this code "
@@ -4476,19 +4589,19 @@ msgid ""
 "<ansys.mapdl.core.Mapdl.nplot>` method:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/plotting.rst:198
+#: ../../pymapdl/doc/source/user_guide/plotting.rst:226
 msgid ""
 "**Mechanical boundary conditions** Forces (arrows) and displacements (cones)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/plotting.rst:202
+#: ../../pymapdl/doc/source/user_guide/plotting.rst:230
 msgid ""
 "Because boundary conditions can only target nodes, you can only use "
 "``plot_bc`` as an argument in the :func:`Mapdl.nplot() "
 "<ansys.mapdl.core.Mapdl.nplot>` method."
 msgstr ""
 
-#: ../../pymapdl/doc/source/user_guide/plotting.rst:211
+#: ../../pymapdl/doc/source/user_guide/plotting.rst:239
 msgid "**Boundary conditions demonstration**"
 msgstr ""
 
