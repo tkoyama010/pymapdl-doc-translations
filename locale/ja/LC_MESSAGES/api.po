@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ansys-mapdl-core 0.74.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 05:37+0000\n"
+"POT-Creation-Date: 2026-12-23 04:50+0000\n"
 "PO-Revision-Date: 2024-05-21 13:45+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2024\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/192978/ja/)\n"
@@ -25,7 +25,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.add\\_file\\_handler"
 msgstr "ansys.mapdl.core.Mapdl.add\\_file\\_handler"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/logging.pydocstring of
 #: ansys.mapdl.core._mapdl_core.logging._CoreLoggingMixin.add_file_handler:2
 msgid "Add a file handler to the MAPDL Python logger."
@@ -35,7 +35,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.allow\\_ignore"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.allow_ignore:2
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
@@ -54,9 +54,9 @@ msgstr ""
 #: ../../pymapdl/src/ansys/mapdl/core/_commands/session/run_controls.pydocstring
 #: of ansys.mapdl.core._commands.session.run_controls.RunControls.cwd:29
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
-#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.input_strings:26
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.input_strings:30
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
-#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:55
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:65
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
 #: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run_multiline:29
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/files.pydocstring of
@@ -281,6 +281,8 @@ msgstr ""
 #: ansys.mapdl.core.Mapdl.muted:21
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.non_interactive:34
+#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
+#: ansys.mapdl.core.Mapdl.progress:28
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.result:26
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
@@ -637,6 +639,7 @@ msgstr ""
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.nplot.rst:0
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.open_apdl_log.rst:0
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.process_is_alive.rst:0
+#: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.progress.rst:0
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.run.rst:0
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.run_multiline.rst:0
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.scalar_param.rst:0
@@ -795,6 +798,7 @@ msgstr ""
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.name.rst:0
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.nplot.rst:0
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.process_is_alive.rst:0
+#: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.progress.rst:0
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.run.rst:0
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.run_multiline.rst:0
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.scalar_param.rst:0
@@ -944,7 +948,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.busy"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.busy:2
 msgid "Check if the MAPDL gRPC server is busy executing a command."
@@ -965,6 +969,8 @@ msgstr ""
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.process_is_alive:8
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
+#: ansys.mapdl.core.Mapdl.progress:15
+#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.mute:9
 msgid ":ref:`bool <python:bltin-boolean-values>`"
 msgstr ""
@@ -978,7 +984,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.chain\\_commands"
 msgstr "ansys.mapdl.core.Mapdl.chain\\_commands"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.chain_commands:2
 msgid "Chain several mapdl commands."
@@ -1019,7 +1025,7 @@ msgstr ""
 #: ../../pymapdl/src/ansys/mapdl/core/_commands/session/run_controls.pydocstring
 #: of ansys.mapdl.core._commands.session.run_controls.RunControls.cwd:20
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
-#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:39
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:49
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
 #: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:30
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/arrays.pydocstring of
@@ -1090,7 +1096,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.check\\_parameter\\_names"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.check_parameter_names:2
 msgid ""
@@ -1121,7 +1127,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.cwd"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_commands/session/run_controls.pydocstring
 #: of ansys.mapdl.core._commands.session.run_controls.RunControls.cwd:2
 msgid "Changes the current working directory."
@@ -1163,7 +1169,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.default\\_file\\_type\\_for\\_plots"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.default_file_type_for_plots:2
 msgid "Default file type for plots."
@@ -1185,7 +1191,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.directory"
 msgstr "ansys.mapdl.core.Mapdl.directory"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.directory:2
 msgid "Current MAPDL working directory."
@@ -1234,7 +1240,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.do"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/contexts.pydocstring of
 #: ansys.mapdl.core._mapdl_extended.contexts._ExtendedLoopContextMixin.do:2
 msgid "Context manager for an APDL ``*DO`` loop."
@@ -1341,7 +1347,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.dowhile"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/contexts.pydocstring of
 #: ansys.mapdl.core._mapdl_extended.contexts._ExtendedLoopContextMixin.dowhile:2
 msgid "Context manager for an APDL ``*DOWHILE`` loop."
@@ -1594,7 +1600,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.exit"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
 #: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.exit:2
 msgid "Exit MAPDL."
@@ -1649,7 +1655,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.exited"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.exited:2
 msgid "Return true if the MAPDL session exited"
@@ -1659,7 +1665,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.exiting"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.exiting:2
 msgid "Check if the MAPDL instance is exiting."
@@ -1674,7 +1680,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.file\\_type\\_for\\_plots"
 msgstr "ansys.mapdl.core.Mapdl.file\\_type\\_for\\_plots"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.file_type_for_plots:2
 msgid "Returns the current file type for plotting."
@@ -1694,7 +1700,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.force\\_output"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.force_output:2
 msgid ""
@@ -1711,7 +1717,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.get"
 msgstr "ansys.mapdl.core.Mapdl.get"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_commands/apdl/parameter_definition.pydocstring
 #: of
 #: ansys.mapdl.core._commands.apdl.parameter_definition.ParameterDefinition.get:2
@@ -11260,7 +11266,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.get\\_array"
 msgstr "ansys.mapdl.core.Mapdl.get\\_array"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/arrays.pydocstring of
 #: ansys.mapdl.core._mapdl_extended.arrays._ExtendedArrayMixin.get_array:2
 msgid "Use ``*VGET`` to retrieve an array from MAPDL."
@@ -11421,7 +11427,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.get\\_esol"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.get_esol:2
 msgid "Get ESOL data."
@@ -11585,7 +11591,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.get\\_etable"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/values.pydocstring of
 #: ansys.mapdl.core._mapdl_extended.values._ExtendedValueMixin.get_etable:2
 msgid "Retrieve an element-table column as a NumPy array."
@@ -11673,7 +11679,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.get\\_nodal\\_constrains"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/analysis.pydocstring of
 #: ansys.mapdl.core._mapdl_extended.analysis._ExtendedAnalysisMixin.get_nodal_constrains:2
 msgid "Get the applied nodal constrains:"
@@ -11712,7 +11718,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.get\\_nodal\\_loads"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/analysis.pydocstring of
 #: ansys.mapdl.core._mapdl_extended.analysis._ExtendedAnalysisMixin.get_nodal_loads:2
 msgid "Get the applied nodal loads."
@@ -11734,7 +11740,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.get\\_nsol"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.get_nsol:2
 msgid "Get NSOL solutions"
@@ -11810,7 +11816,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.get\\_value"
 msgstr "ansys.mapdl.core.Mapdl.get\\_value"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/values.pydocstring of
 #: ansys.mapdl.core._mapdl_extended.values._ExtendedValueMixin.get_value:2
 msgid "Runs the MAPDL GET command and returns a Python value."
@@ -11924,7 +11930,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.get\\_variable"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.get_variable:2
 msgid "Obtain the POST26 time-history variable values lazily."
@@ -11991,7 +11997,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.graphics\\_backend"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.graphics_backend:2
 msgid "Returns current graphics backend."
@@ -12001,7 +12007,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.hostname"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.hostname:2
 msgid "Return the hostname of the machine MAPDL is running in."
@@ -12092,7 +12098,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.info"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.info:2
 msgid "General information"
@@ -12102,7 +12108,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.input\\_strings"
 msgstr "ansys.mapdl.core.Mapdl.input\\_strings"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
 #: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.input_strings:2
 msgid "Run several commands as a single block."
@@ -12120,9 +12126,16 @@ msgid ""
 msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
-#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.input_strings:12
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.input_strings:9
+msgid ""
+"Show the status of the block on standard error while it runs, overriding "
+":attr:`Mapdl.progress <ansys.mapdl.core.Mapdl.progress>` for this call."
+msgstr ""
+
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
-#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:28
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.input_strings:16
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:36
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
 #: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run_multiline:15
 #: ../../pymapdl/src/ansys/mapdl/core/cli/check.pydocstring of
@@ -12149,7 +12162,7 @@ msgid ":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`str\\``"
 msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
-#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.input_strings:13
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.input_strings:17
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
 #: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run_multiline:16
 msgid ""
@@ -12158,7 +12171,7 @@ msgid ""
 msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
-#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.input_strings:27
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.input_strings:31
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
 #: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run_multiline:30
 msgid "Run several commands from Python multi-line string."
@@ -12168,7 +12181,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.inquire"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_commands/apdl/parameter_definition.pydocstring
 #: of
 #: ansys.mapdl.core._commands.apdl.parameter_definition.ParameterDefinition.inquire:2
@@ -12515,7 +12528,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.is\\_alive"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.is_alive:2
 msgid "True when there is an active connect to the gRPC server."
@@ -12530,7 +12543,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.is\\_console"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.is_console:2
 msgid "Return true if using console to connect to the MAPDL instance."
@@ -12540,7 +12553,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.is\\_corba"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.is_corba:2
 msgid "Return true if using corba to connect to the MAPDL instance."
@@ -12550,7 +12563,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.is\\_grpc"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.is_grpc:2
 msgid "Return true if using grpc to connect to the MAPDL instance."
@@ -12560,7 +12573,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.jobid"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.jobid:2
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
@@ -12584,7 +12597,7 @@ msgstr ":class:`python:int`"
 msgid "ansys.mapdl.core.Mapdl.jobname"
 msgstr "ansys.mapdl.core.Mapdl.jobname"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.jobname:2
 msgid "MAPDL job name."
@@ -12599,7 +12612,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.kill\\_job"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_grpc/lifecycle.pydocstring of
 #: ansys.mapdl.core._mapdl_grpc.lifecycle._GrpcLifecycleMixin.kill_job:2
 msgid "Kill an HPC job"
@@ -12722,7 +12735,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.last\\_response"
 msgstr "ansys.mapdl.core.Mapdl.last\\_response"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.last_response:2
 msgid "Returns the last response from MAPDL."
@@ -12732,7 +12745,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.launched"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.launched:2
 msgid "Check if the MAPDL instance has been launched by PyMAPDL."
@@ -12742,8 +12755,8 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.list\\_error\\_file"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.list_error_file:2
 msgid "Listing of errors written in JOBNAME.err"
@@ -12767,8 +12780,8 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.list\\_files"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/files.pydocstring of
 #: ansys.mapdl.core._mapdl_core.files._CoreFileMixin.list_files:2
 msgid "List the files in the working directory of MAPDL."
@@ -12805,7 +12818,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.load\\_array"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/arrays.pydocstring of
 #: ansys.mapdl.core._mapdl_extended.arrays._ExtendedArrayMixin.load_array:2
 msgid "Load an array from Python to MAPDL."
@@ -12837,7 +12850,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.load\\_table"
 msgstr "ansys.mapdl.core.Mapdl.load\\_table"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_extended/arrays.pydocstring of
 #: ansys.mapdl.core._mapdl_extended.arrays._ExtendedArrayMixin.load_table:2
 msgid "Load a table from Python to into MAPDL."
@@ -13009,7 +13022,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.locked"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.locked:2
 msgid "Instance is in use within a pool."
@@ -13024,7 +13037,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.logger"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.logger:2
 msgid "MAPDL Python-based logger."
@@ -13098,7 +13111,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.mapdl\\_on\\_hpc"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.mapdl_on_hpc:2
 msgid "Check if MAPDL is running on an HPC cluster."
@@ -13115,8 +13128,8 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.mute"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.mute:2
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
@@ -13146,7 +13159,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.muted"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.muted:2
 msgid "Context manager that suppress all output from MAPDL"
@@ -13163,7 +13176,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.name"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.name:2
 msgid "Instance unique identifier."
@@ -13180,7 +13193,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.non\\_interactive"
 msgstr "ansys.mapdl.core.Mapdl.non\\_interactive"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.non_interactive:2
 msgid "Non-interactive context manager."
@@ -13304,7 +13317,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.on\\_docker"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.on_docker:2
 msgid "Check if MAPDL is running on docker."
@@ -13314,7 +13327,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.open\\_apdl\\_log"
 msgstr "ansys.mapdl.core.Mapdl.open\\_apdl\\_log"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/logging.pydocstring of
 #: ansys.mapdl.core._mapdl_core.logging._CoreLoggingMixin.open_apdl_log:2
 msgid "Start writing APDL commands to an input file."
@@ -13324,7 +13337,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.open\\_gui"
 msgstr "ansys.mapdl.core.Mapdl.open\\_gui"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
 #: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.open_gui:2
 msgid "Save the existing database and open it up in the MAPDL GUI."
@@ -13380,7 +13393,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.platform"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.platform:2
 msgid "Return the platform where MAPDL is running."
@@ -13390,7 +13403,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.print\\_com"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.print_com:2
 msgid ""
@@ -13402,7 +13415,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.process\\_is\\_alive"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.process_is_alive:2
 msgid "Check if the MAPDL process is alive."
@@ -13413,11 +13426,47 @@ msgstr ""
 msgid "True if the MAPDL process is alive, False otherwise."
 msgstr ""
 
+#: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.progress.rst:2
+msgid "ansys.mapdl.core.Mapdl.progress"
+msgstr ""
+
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
+#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
+#: ansys.mapdl.core.Mapdl.progress:2
+msgid "Show the status of long commands while they run."
+msgstr ""
+
+#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
+#: ansys.mapdl.core.Mapdl.progress:4
+msgid ""
+"When ``True``, a command still running after 2 seconds shows its name and "
+"the elapsed time on standard error. The default is ``False``, which prints "
+"nothing. Only gRPC sessions show the status; console and in-process sessions"
+" ignore this setting."
+msgstr ""
+
+#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
+#: ansys.mapdl.core.Mapdl.progress:9
+msgid ""
+"A single call can override this setting with the ``progress`` keyword "
+"argument, for example ``mapdl.solve(progress=True)``."
+msgstr ""
+
+#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
+#: ansys.mapdl.core.Mapdl.progress:16
+msgid "Whether long commands show their status."
+msgstr ""
+
+#: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
+#: ansys.mapdl.core.Mapdl.progress:29
+msgid "Show the status of every long command in this session."
+msgstr ""
+
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.Mapdl.remove_file_handler.rst:2
 msgid "ansys.mapdl.core.Mapdl.remove\\_file\\_handler"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/logging.pydocstring of
 #: ansys.mapdl.core._mapdl_core.logging._CoreLoggingMixin.remove_file_handler:2
 msgid "Remove the file handler from the MAPDL Python logger."
@@ -13431,7 +13480,7 @@ msgstr "ansys.mapdl.core.Mapdl.remove\\_temp\\_dir\\_on\\_exit"
 msgid "ansys.mapdl.core.Mapdl.result"
 msgstr "ansys.mapdl.core.Mapdl.result"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.result:2
 msgid ""
@@ -13462,7 +13511,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.result\\_file"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.result_file:2
 msgid "Return the RST file path."
@@ -13472,7 +13521,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.run"
 msgstr "ansys.mapdl.core.Mapdl.run"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
 #: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:2
 msgid "Run single APDL command."
@@ -13504,7 +13553,12 @@ msgid ""
 "  avoid_non_interactive : :class:`bool`   *(Development use only)*   Avoids "
 "the non-interactive mode for this specific command.   Defaults to ``False``."
 "  verbose : :class:`bool`   Prints the command to the screen before running "
-"it.   Defaults to ``False``."
+"it.   Defaults to ``False``.  progress : :class:`bool`   Shows the status of"
+" the command on standard error while it   runs, overriding "
+":attr:`Mapdl.progress   <ansys.mapdl.core.Mapdl.progress>` for this call. "
+"Cannot be   combined with ``verbose``. Ignored inside   "
+":attr:`non_interactive <ansys.mapdl.core.Mapdl.non_interactive>`,   where "
+"the command only runs when the block exits."
 msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
@@ -13522,6 +13576,8 @@ msgstr ""
 #: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:15
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
 #: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:20
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:24
 msgid "bool"
 msgstr "bool"
 
@@ -13544,29 +13600,56 @@ msgid ""
 msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
-#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:29
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:25
+msgid "progress : :class:`bool`"
+msgstr ""
+
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:26
+msgid ""
+"Shows the status of the command on standard error while it runs, overriding "
+":attr:`Mapdl.progress <ansys.mapdl.core.Mapdl.progress>` for this call. "
+"Cannot be combined with ``verbose``. Ignored inside :attr:`non_interactive "
+"<ansys.mapdl.core.Mapdl.non_interactive>`, where the command only runs when "
+"the block exits."
+msgstr ""
+
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:37
 msgid "Command output from MAPDL."
 msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
-#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:40
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:42
+msgid ""
+":raises :obj:`ValueError`: If ``verbose`` and ``progress`` are both "
+"``True``, if the command"
+msgstr ""
+
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:43
+msgid "spans several lines, or if it is longer than 639 characters."
+msgstr ""
+
+#: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:50
 msgid "**Running non-interactive commands**"
 msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
-#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:42
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:52
 msgid ""
 "When two or more commands need to be run non-interactively (i.e. "
 "``*VWRITE``) use"
 msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
-#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:49
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:59
 msgid "Alternatively, you can simply run a block of commands with:"
 msgstr ""
 
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
-#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:58
+#: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run:68
 msgid "Equivalent Pythonic method:"
 msgstr ""
 
@@ -13574,7 +13657,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.run\\_as\\_routine"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/contexts/run_as_routine.pydocstring of
 #: ansys.mapdl.core.contexts.run_as_routine._RunAsRoutineMixin.run_as_routine:2
 msgid "Run commands at a routine and then revert to the prior routine."
@@ -13596,7 +13679,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.run\\_multiline"
 msgstr "ansys.mapdl.core.Mapdl.run\\_multiline"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/execution.pydocstring of
 #: ansys.mapdl.core._mapdl_core.execution._CoreExecutionMixin.run_multiline:2
 msgid "Run several commands as a single block"
@@ -13621,7 +13704,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.save\\_selection"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.save_selection:2
 msgid "Save selection"
@@ -13639,7 +13722,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.scalar\\_param"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.scalar_param:2
 msgid "Return a scalar parameter as a float."
@@ -13729,7 +13812,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.screenshot"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/plotting.pydocstring of
 #: ansys.mapdl.core._mapdl_core.plotting._CorePlottingMixin.screenshot:2
 msgid "Take an MAPDL screenshot and show it in a popup window."
@@ -13797,7 +13880,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.selector"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/doc/source/api/selector.rst:56:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.selector:2
@@ -13847,7 +13930,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.set\\_log\\_level"
 msgstr "ansys.mapdl.core.Mapdl.set\\_log\\_level"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_mapdl_core/logging.pydocstring of
 #: ansys.mapdl.core._mapdl_core.logging._CoreLoggingMixin.set_log_level:2
 msgid "Set the MAPDL Python logger level."
@@ -13857,7 +13940,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.thermal\\_result"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.thermal_result:2
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
@@ -13874,7 +13957,7 @@ msgstr ""
 msgid "ansys.mapdl.core.Mapdl.version"
 msgstr "ansys.mapdl.core.Mapdl.version"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.Mapdl.version:2
 msgid "MAPDL build version."
@@ -18013,7 +18096,7 @@ msgid "ansys.mapdl.core.launcher.close\\_all\\_local\\_instances"
 msgstr "ansys.mapdl.core.launcher.close\\_all\\_local\\_instances"
 
 #: ../../pymapdl/doc/source/api/launcher.rst:19:<autosummary>:1
-#: ../../pymapdl/doc/source/api/mapdl.rst:143:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:144:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/launcher/connection.pydocstring of
 #: ansys.mapdl.core.launcher.connection.close_all_local_instances:2
 msgid "Close all MAPDL instances within a port_range."
@@ -18044,7 +18127,7 @@ msgstr ""
 #: ../../pymapdl/doc/source/api/cli.rst:42:<autosummary>:1
 #: ../../pymapdl/doc/source/api/launcher.rst:19:<autosummary>:1
 #: ../../pymapdl/doc/source/api/launcher.rst:33:<autosummary>:1
-#: ../../pymapdl/doc/source/api/mapdl.rst:143:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:144:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/launcher/connection.pydocstring of
 #: ansys.mapdl.core.launcher.connection.stop:2
 msgid ""
@@ -18111,7 +18194,7 @@ msgid "ansys.mapdl.core.launcher.launch\\_mapdl"
 msgstr "ansys.mapdl.core.launcher.launch\\_mapdl"
 
 #: ../../pymapdl/doc/source/api/launcher.rst:19:<autosummary>:1
-#: ../../pymapdl/doc/source/api/mapdl.rst:143:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:144:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/launcher/__init__.pydocstring of
 #: ansys.mapdl.core.launcher.launch_mapdl:2
 msgid "Launch MAPDL or connect to existing instance."
@@ -18885,7 +18968,7 @@ msgid "ansys.mapdl.core.launcher.launch\\_mapdl\\_process"
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/launcher.rst:19:<autosummary>:1
-#: ../../pymapdl/doc/source/api/mapdl.rst:143:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:144:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/launcher/__init__.pydocstring of
 #: ansys.mapdl.core.launcher.launch_mapdl_process:2
 msgid ""
@@ -20986,7 +21069,7 @@ msgstr ""
 msgid "ansys.mapdl.core.mapdl\\_grpc.MapdlGrpc.channel\\_state"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.channel_state:2
 msgid "Returns the gRPC channel state."
@@ -21042,7 +21125,7 @@ msgstr ""
 msgid "ansys.mapdl.core.mapdl\\_grpc.MapdlGrpc.connection"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.connection:2
 msgid ""
@@ -21054,7 +21137,7 @@ msgstr ""
 msgid "ansys.mapdl.core.mapdl\\_grpc.MapdlGrpc.download"
 msgstr "ansys.mapdl.core.mapdl\\_grpc.MapdlGrpc.download"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.download:2
 msgid "Download files from the gRPC instance working directory"
@@ -21197,7 +21280,7 @@ msgstr ""
 msgid "ansys.mapdl.core.mapdl\\_grpc.MapdlGrpc.download\\_project"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.download_project:2
 msgid "Download all the project files located in the MAPDL working directory."
@@ -21225,7 +21308,7 @@ msgstr ""
 msgid "ansys.mapdl.core.mapdl\\_grpc.MapdlGrpc.download\\_result"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.download_result:2
 msgid "Download remote result files to a local directory"
@@ -21260,7 +21343,7 @@ msgstr ""
 msgid "ansys.mapdl.core.mapdl\\_grpc.MapdlGrpc.file"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/_commands/post1/set_up.pydocstring of
 #: ansys.mapdl.core._commands.post1.set_up.SetUp.file:2
 msgid "Specifies the data file where results are to be found."
@@ -21328,7 +21411,7 @@ msgstr ""
 msgid "ansys.mapdl.core.mapdl\\_grpc.MapdlGrpc.ip"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.ip:2
 msgid "Return the MAPDL gRPC instance IP."
@@ -21343,7 +21426,7 @@ msgstr ""
 msgid "ansys.mapdl.core.mapdl\\_grpc.MapdlGrpc.is\\_local"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.is_local:2
 msgid "Check if the instance is running locally or remotely."
@@ -21365,7 +21448,7 @@ msgstr "ansys.mapdl.core.mapdl\\_grpc.MapdlGrpc.mute"
 msgid "ansys.mapdl.core.mapdl\\_grpc.MapdlGrpc.port"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.port:2
 msgid "Returns the MAPDL gRPC instance port."
@@ -21380,7 +21463,7 @@ msgstr ""
 msgid "ansys.mapdl.core.mapdl\\_grpc.MapdlGrpc.upload"
 msgstr "ansys.mapdl.core.mapdl\\_grpc.MapdlGrpc.upload"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/mapdl_grpc.pydocstring of
 #: ansys.mapdl.core.mapdl_grpc.MapdlGrpc.upload:2
 msgid "Upload a file to the grpc instance"
@@ -21905,7 +21988,7 @@ msgstr ""
 msgid "ansys.mapdl.core.plotting.ALLOWED\\_TARGETS"
 msgstr "ansys.mapdl.core.plotting.ALLOWED\\_TARGETS"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:98:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:99:<autosummary>:1
 #: ../../pymapdl/src/ansys/mapdl/core/plotting/__init__.pydocstring of
 #: ansys.mapdl.core.plotting.ALLOWED_TARGETS:2
 #: ../../pymapdl/src/ansys/mapdl/core/plotting/__init__.pydocstring of
@@ -25967,7 +26050,7 @@ msgid ""
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/launcher.rst:33:<autosummary>:1
-#: ../../pymapdl/doc/source/api/mapdl.rst:143:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:144:<autosummary>:1
 msgid ":py:obj:`stop_mapdl <ansys.mapdl.core.stop_mapdl>`\\ \\(\\[port\\, pid\\, all\\]\\)"
 msgstr ""
 
@@ -26120,7 +26203,7 @@ msgid ""
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.add_file_handler <ansys.mapdl.core.Mapdl.add_file_handler>`\\"
 " \\(filepath\\[\\, append\\, level\\]\\)"
@@ -26128,79 +26211,79 @@ msgstr ""
 ":py:obj:`Mapdl.add_file_handler <ansys.mapdl.core.Mapdl.add_file_handler>`\\"
 " \\(filepath\\[\\, append\\, level\\]\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.allow_ignore <ansys.mapdl.core.Mapdl.allow_ignore>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.busy <ansys.mapdl.core.Mapdl.busy>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.chain_commands <ansys.mapdl.core.Mapdl.chain_commands>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.check_parameter_names "
 "<ansys.mapdl.core.Mapdl.check_parameter_names>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.cwd <ansys.mapdl.core.Mapdl.cwd>`\\ \\(\\[dirpath\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.default_file_type_for_plots "
 "<ansys.mapdl.core.Mapdl.default_file_type_for_plots>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.directory <ansys.mapdl.core.Mapdl.directory>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.do <ansys.mapdl.core.Mapdl.do>`\\ \\(par\\[\\, ival\\, "
 "fval\\, inc\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.dowhile <ansys.mapdl.core.Mapdl.dowhile>`\\ \\(par\\, "
 "\\*\\*kwargs\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.exit <ansys.mapdl.core.Mapdl.exit>`\\ \\(\\[save\\, force\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.exited <ansys.mapdl.core.Mapdl.exited>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.exiting <ansys.mapdl.core.Mapdl.exiting>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.file_type_for_plots "
 "<ansys.mapdl.core.Mapdl.file_type_for_plots>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.finish_job_on_exit "
 "<ansys.mapdl.core.Mapdl.finish_job_on_exit>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.force_output <ansys.mapdl.core.Mapdl.force_output>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.get <ansys.mapdl.core.Mapdl.get>`\\ \\(\\[par\\, entity\\, "
 "entnum\\, item1\\, ...\\]\\)"
@@ -26208,7 +26291,7 @@ msgstr ""
 ":py:obj:`Mapdl.get <ansys.mapdl.core.Mapdl.get>`\\ \\(\\[par\\, entity\\, "
 "entnum\\, item1\\, ...\\]\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.get_array <ansys.mapdl.core.Mapdl.get_array>`\\ "
 "\\(\\[entity\\, entnum\\, item1\\, ...\\]\\)"
@@ -26216,37 +26299,37 @@ msgstr ""
 ":py:obj:`Mapdl.get_array <ansys.mapdl.core.Mapdl.get_array>`\\ "
 "\\(\\[entity\\, entnum\\, item1\\, ...\\]\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.get_etable <ansys.mapdl.core.Mapdl.get_etable>`\\ "
 "\\(item\\[\\, comp\\, option\\, lab\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.get_esol <ansys.mapdl.core.Mapdl.get_esol>`\\ \\(\\[elem\\, "
 "node\\, item\\, comp\\, ...\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.get_nodal_constrains "
 "<ansys.mapdl.core.Mapdl.get_nodal_constrains>`\\ \\(\\[label\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.get_nodal_loads <ansys.mapdl.core.Mapdl.get_nodal_loads>`\\ "
 "\\(\\[label\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.get_nsol <ansys.mapdl.core.Mapdl.get_nsol>`\\ \\(\\[node\\, "
 "item\\, comp\\, name\\, sector\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.get_value <ansys.mapdl.core.Mapdl.get_value>`\\ "
 "\\(\\[entity\\, entnum\\, item1\\, ...\\]\\)"
@@ -26254,98 +26337,96 @@ msgstr ""
 ":py:obj:`Mapdl.get_value <ansys.mapdl.core.Mapdl.get_value>`\\ "
 "\\(\\[entity\\, entnum\\, item1\\, ...\\]\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.get_variable <ansys.mapdl.core.Mapdl.get_variable>`\\ "
 "\\(\\[ir\\, tstrt\\, kcplx\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.graphics_backend <ansys.mapdl.core.Mapdl.graphics_backend>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.hostname <ansys.mapdl.core.Mapdl.hostname>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.ignore_errors <ansys.mapdl.core.Mapdl.ignore_errors>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.info <ansys.mapdl.core.Mapdl.info>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.input_strings <ansys.mapdl.core.Mapdl.input_strings>`\\ "
-"\\(commands\\)"
+"\\(commands\\, \\*\\[\\, progress\\]\\)"
 msgstr ""
-":py:obj:`Mapdl.input_strings <ansys.mapdl.core.Mapdl.input_strings>`\\ "
-"\\(commands\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.inquire <ansys.mapdl.core.Mapdl.inquire>`\\ \\(\\[strarray\\,"
 " func\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.is_alive <ansys.mapdl.core.Mapdl.is_alive>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.is_console <ansys.mapdl.core.Mapdl.is_console>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.is_corba <ansys.mapdl.core.Mapdl.is_corba>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.is_grpc <ansys.mapdl.core.Mapdl.is_grpc>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.jobid <ansys.mapdl.core.Mapdl.jobid>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.jobname <ansys.mapdl.core.Mapdl.jobname>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.kill_job <ansys.mapdl.core.Mapdl.kill_job>`\\ \\(jobid\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.last_response <ansys.mapdl.core.Mapdl.last_response>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.launched <ansys.mapdl.core.Mapdl.launched>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.list_error_file <ansys.mapdl.core.Mapdl.list_error_file>`\\ "
 "\\(\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.list_files <ansys.mapdl.core.Mapdl.list_files>`\\ "
 "\\(\\[refresh\\_cache\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.load_array <ansys.mapdl.core.Mapdl.load_array>`\\ \\(name\\, "
 "array\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.load_table <ansys.mapdl.core.Mapdl.load_table>`\\ \\(name\\, "
 "array\\[\\, var1\\, var2\\, ...\\]\\)"
@@ -26353,40 +26434,40 @@ msgstr ""
 ":py:obj:`Mapdl.load_table <ansys.mapdl.core.Mapdl.load_table>`\\ \\(name\\, "
 "array\\[\\, var1\\, var2\\, ...\\]\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.locked <ansys.mapdl.core.Mapdl.locked>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.logger <ansys.mapdl.core.Mapdl.logger>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.mapdl_on_hpc <ansys.mapdl.core.Mapdl.mapdl_on_hpc>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.mute <ansys.mapdl.core.Mapdl.mute>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.muted <ansys.mapdl.core.Mapdl.muted>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.name <ansys.mapdl.core.Mapdl.name>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.non_interactive <ansys.mapdl.core.Mapdl.non_interactive>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.on_docker <ansys.mapdl.core.Mapdl.on_docker>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.open_apdl_log <ansys.mapdl.core.Mapdl.open_apdl_log>`\\ "
 "\\(filename\\[\\, mode\\]\\)"
@@ -26394,46 +26475,50 @@ msgstr ""
 ":py:obj:`Mapdl.open_apdl_log <ansys.mapdl.core.Mapdl.open_apdl_log>`\\ "
 "\\(filename\\[\\, mode\\]\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.open_gui <ansys.mapdl.core.Mapdl.open_gui>`\\ "
 "\\(\\[include\\_result\\, inplace\\, ...\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.platform <ansys.mapdl.core.Mapdl.platform>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.print_com <ansys.mapdl.core.Mapdl.print_com>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.process_is_alive <ansys.mapdl.core.Mapdl.process_is_alive>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
+msgid ":py:obj:`Mapdl.progress <ansys.mapdl.core.Mapdl.progress>`"
+msgstr ""
+
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.remove_file_handler "
 "<ansys.mapdl.core.Mapdl.remove_file_handler>`\\ \\(\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.remove_temp_dir_on_exit "
 "<ansys.mapdl.core.Mapdl.remove_temp_dir_on_exit>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.result <ansys.mapdl.core.Mapdl.result>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.result_file <ansys.mapdl.core.Mapdl.result_file>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.run <ansys.mapdl.core.Mapdl.run>`\\ \\(command\\[\\, "
 "write\\_to\\_log\\, mute\\]\\)"
@@ -26441,13 +26526,13 @@ msgstr ""
 ":py:obj:`Mapdl.run <ansys.mapdl.core.Mapdl.run>`\\ \\(command\\[\\, "
 "write\\_to\\_log\\, mute\\]\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.run_as_routine <ansys.mapdl.core.Mapdl.run_as_routine>`\\ "
 "\\(routine\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.run_multiline <ansys.mapdl.core.Mapdl.run_multiline>`\\ "
 "\\(commands\\)"
@@ -26455,27 +26540,27 @@ msgstr ""
 ":py:obj:`Mapdl.run_multiline <ansys.mapdl.core.Mapdl.run_multiline>`\\ "
 "\\(commands\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.save_selection <ansys.mapdl.core.Mapdl.save_selection>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.scalar_param <ansys.mapdl.core.Mapdl.scalar_param>`\\ "
 "\\(pname\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.screenshot <ansys.mapdl.core.Mapdl.screenshot>`\\ "
 "\\(\\[savefig\\, default\\_name\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.selector <ansys.mapdl.core.Mapdl.selector>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ""
 ":py:obj:`Mapdl.set_log_level <ansys.mapdl.core.Mapdl.set_log_level>`\\ "
 "\\(loglevel\\)"
@@ -26483,29 +26568,29 @@ msgstr ""
 ":py:obj:`Mapdl.set_log_level <ansys.mapdl.core.Mapdl.set_log_level>`\\ "
 "\\(loglevel\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.thermal_result <ansys.mapdl.core.Mapdl.thermal_result>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:89:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:90:<autosummary>:1
 msgid ":py:obj:`Mapdl.version <ansys.mapdl.core.Mapdl.version>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:91
+#: ../../pymapdl/doc/source/api/mapdl.rst:92
 msgid "Constants"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:98:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:99:<autosummary>:1
 msgid ""
 ":py:obj:`plotting.ALLOWED_TARGETS "
 "<ansys.mapdl.core.plotting.ALLOWED_TARGETS>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:98:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:99:<autosummary>:1
 msgid ":py:obj:`plotting.BCS <ansys.mapdl.core.plotting.BCS>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:100
+#: ../../pymapdl/doc/source/api/mapdl.rst:101
 msgid "``mapdl_grpc.MapdlGrpc`` methods"
 msgstr ""
 
@@ -26649,29 +26734,29 @@ msgid ""
 "with a maximum message length of 8 MB."
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.channel_state "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.channel_state>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.check_status "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.check_status>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid "Return MAPDL status."
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.connection "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.connection>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.download "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.download>`\\ \\(files\\[\\, ...\\]\\)"
@@ -26679,37 +26764,37 @@ msgstr ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.download "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.download>`\\ \\(files\\[\\, ...\\]\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.download_project "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.download_project>`\\ \\(\\[...\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.download_result "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.download_result>`\\ \\(\\[path\\, "
 "...\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.file "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.file>`\\ \\(\\[fname\\, ext\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.ip <ansys.mapdl.core.mapdl_grpc.MapdlGrpc.ip>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.is_local "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.is_local>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.list_error_file "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.list_error_file>`\\ \\(\\)"
@@ -26717,7 +26802,7 @@ msgstr ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.list_error_file "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.list_error_file>`\\ \\(\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.list_files "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.list_files>`\\ "
@@ -26727,19 +26812,19 @@ msgstr ""
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.list_files>`\\ "
 "\\(\\[refresh\\_cache\\]\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.mute "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.mute>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.port "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.port>`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:122:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:123:<autosummary>:1
 msgid ""
 ":py:obj:`mapdl_grpc.MapdlGrpc.upload "
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.upload>`\\ \\(file\\_name\\[\\, "
@@ -26749,11 +26834,11 @@ msgstr ""
 "<ansys.mapdl.core.mapdl_grpc.MapdlGrpc.upload>`\\ \\(file\\_name\\[\\, "
 "...\\]\\)"
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:124
+#: ../../pymapdl/doc/source/api/mapdl.rst:125
 msgid "Session management and launcher"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:126
+#: ../../pymapdl/doc/source/api/mapdl.rst:127
 msgid ""
 "High-level helpers to start or connect to MAPDL instances live in the "
 ":mod:`ansys.mapdl.core.launcher` module. Use "
@@ -26766,35 +26851,35 @@ msgid ""
 ":func:`ansys.mapdl.core.launcher.launch_mapdl`."
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:143:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:144:<autosummary>:1
 msgid ""
 ":py:obj:`launcher.launch_mapdl <ansys.mapdl.core.launcher.launch_mapdl>`\\ "
 "\\(\\[exec\\_file\\, ...\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:143:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:144:<autosummary>:1
 msgid ""
 ":py:obj:`launcher.launch_mapdl_process "
 "<ansys.mapdl.core.launcher.launch_mapdl_process>`\\ \\(\\[exec\\_file\\, "
 "...\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:143:<autosummary>:1
+#: ../../pymapdl/doc/source/api/mapdl.rst:144:<autosummary>:1
 msgid ""
 ":py:obj:`launcher.close_all_local_instances "
 "<ansys.mapdl.core.launcher.close_all_local_instances>`\\ "
 "\\(\\[port\\_range\\]\\)"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:145
+#: ../../pymapdl/doc/source/api/mapdl.rst:146
 msgid "Transport-specific behavior"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:147
+#: ../../pymapdl/doc/source/api/mapdl.rst:148
 msgid "Note"
 msgstr ""
 
-#: ../../pymapdl/doc/source/api/mapdl.rst:148
+#: ../../pymapdl/doc/source/api/mapdl.rst:149
 msgid ""
 "Some session-management and file-transfer behavior is transport-specific. "
 "For example, file upload/download and session persistence are implemented on"
