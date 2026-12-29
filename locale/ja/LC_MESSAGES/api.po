@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ansys-mapdl-core 0.74.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 04:50+0000\n"
+"POT-Creation-Date: 2026-12-29 05:58+0000\n"
 "PO-Revision-Date: 2024-05-21 13:45+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2024\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/192978/ja/)\n"
@@ -23272,10 +23272,8 @@ msgstr ""
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.pool.MapdlPool.rst:31:<autosummary>:1
 msgid ""
 ":py:obj:`next_available <ansys.mapdl.core.pool.MapdlPool.next_available>`\\ "
-"\\(\\[return\\_index\\, as\\_ctx\\]\\)"
+"\\(\\[return\\_index\\, as\\_ctx\\, timeout\\]\\)"
 msgstr ""
-":py:obj:`next_available <ansys.mapdl.core.pool.MapdlPool.next_available>`\\ "
-"\\(\\[return\\_index\\, as\\_ctx\\]\\)"
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.pool.MapdlPool.rst:31:<autosummary>:1
 msgid "Wait until an instance of MAPDL is available and return that instance."
@@ -23477,7 +23475,7 @@ msgstr ""
 "\\(component\\)"
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
-msgid "Elastic nodal component strain"
+msgid "Elastic nodal component strain."
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
@@ -23503,7 +23501,7 @@ msgstr ""
 "\\(component\\)"
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
-msgid "Nodal elastic principal elastic strain."
+msgid "Elastic nodal principal strain."
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
@@ -23569,7 +23567,7 @@ msgstr ""
 "\\(component\\)"
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
-msgid "Nodal plastic principal plastic strain."
+msgid "Plastic nodal principal strain."
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
@@ -23623,7 +23621,7 @@ msgstr ""
 "\\(\\[component\\]\\)"
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
-msgid "Nodal X, Y, or Z structural rotation"
+msgid "Nodal X, Y, or Z structural rotation."
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
@@ -23661,7 +23659,7 @@ msgstr ""
 "\\(component\\)"
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
-msgid "Thermal nodal component strain"
+msgid "Thermal nodal component strain."
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
@@ -23687,7 +23685,7 @@ msgstr ""
 "\\(component\\)"
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
-msgid "Nodal thermal principal thermal strain."
+msgid "Thermal nodal principal strain."
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
@@ -23715,7 +23713,7 @@ msgstr ""
 "\\(component\\)"
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
-msgid "Total nodal component strain"
+msgid "Total nodal component strain."
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
@@ -23741,7 +23739,7 @@ msgstr ""
 "\\(component\\)"
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
-msgid "Total nodal principal total strain."
+msgid "Total nodal principal strain."
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
@@ -23877,7 +23875,7 @@ msgstr ""
 "\\(\\[component\\, ...\\]\\)"
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
-msgid "Plot nodal displacement"
+msgid "Plot nodal displacement."
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
@@ -24143,7 +24141,7 @@ msgstr ""
 "\\(component\\)"
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1
-msgid "Plot nodal total component starin."
+msgid "Plot nodal total component strain."
 msgstr ""
 
 #: ../../pymapdl/doc/source/api/_autosummary/ansys.mapdl.core.post.PostProcessing.rst:83:<autosummary>:1

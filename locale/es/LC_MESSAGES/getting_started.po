@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ansys-mapdl-core 0.74.dev0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 13:02+0000\n"
+"POT-Creation-Date: 2026-12-29 05:58+0000\n"
 "PO-Revision-Date: 2024-05-21 13:45+0000\n"
 "Language-Team: Spanish (https://app.transifex.com/tkoyama010/teams/192978/es/)\n"
 "MIME-Version: 1.0\n"
@@ -1085,75 +1085,101 @@ msgid ""
 msgstr ""
 
 #: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:372
-msgid "Configuring the test suite"
+msgid "Updating plot reference images"
 msgstr ""
 
 #: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:374
+msgid ""
+"Plotting tests compare each plot with a reference image in the "
+"``tests/.image_cache`` directory. A plot that differs from its reference, or"
+" a plot without a reference, fails the test. When a test fails this way in "
+"CI, the images from the comparison are attached to the run as a ``failed-"
+"images-*`` artifact."
+msgstr ""
+
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:380
+msgid ""
+"If the change to the plot is intended, regenerate the reference locally and "
+"commit the new image in your pull request so that reviewers can check it:"
+msgstr ""
+
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:387
+msgid ""
+"If a plot renders differently on each MAPDL version, replace its image with "
+"a directory of the same name that holds one image per version. The test "
+"passes when the plot matches any image in that directory."
+msgstr ""
+
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:393
+msgid "Configuring the test suite"
+msgstr ""
+
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:395
 msgid ""
 "PyMAPDL can operate in multiple situations, or configurations. To test these"
 " different configurations, you can use the `pytest` framework with specific "
 "environment variables."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:377
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:398
 msgid "The list of environment variables that can be set includes:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:380
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:401
 msgid "Environment variable"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:380
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:401
 msgid "Values"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:380
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:401
 msgid "Default"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:380
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:401
 #: ../../pymapdl/doc/source/getting_started/write_documentation.rst:162
 msgid "Usage"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:382
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:403
 msgid ":envvar:`ON_CI`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:382
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:384
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:386
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:388
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:390
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:392
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:394
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:398
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:403
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:405
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:407
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:409
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:411
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:413
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:415
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:419
 msgid "`True`/`False`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:382
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:388
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:390
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:394
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:403
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:409
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:411
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:415
 msgid "`False`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:382
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:403
 msgid "Tell Pytest it is running on GitHub Actions"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:384
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:405
 msgid ":envvar:`ON_LOCAL`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:384
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:386
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:392
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:398
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:405
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:407
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:413
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:419
 msgid "Detected"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:384
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:405
 msgid ""
 "Tell Pytest that PyMAPDL is running on local, and the test should match "
 "that. The default is to detect whether MAPDL is installed or not. If the "
@@ -1161,97 +1187,97 @@ msgid ""
 ":envvar:`ON_LOCAL` is `False`."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:386
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:407
 msgid ":envvar:`ON_UBUNTU`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:386
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:407
 msgid ""
 "Tell Pytest that PyMAPDL is running on Ubuntu, and the test should match "
 "that."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:388
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:409
 msgid ":envvar:`TESTING_MINIMAL`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:388
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:409
 msgid ""
 "Tell Pytest that PyMAPDL is installed with the minimal requirements, hence "
 "it won't run tests that requires libraries like PyVista, DPF, etc."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:390
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:411
 msgid ":envvar:`PYMAPDL_DEBUG_TESTING`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:390
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:411
 msgid ""
 "Tell PyMAPDL to enable debug while testing. This means that the APDL "
 "commands are recorded to the file `pymapdl.apdl` and the debug calls are "
 "logged into the file `pymapdl.log`."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:392
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:413
 msgid ":envvar:`HAS_GRPC`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:392
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:413
 msgid ""
 "Tell PyMAPDL that the gRPC interface is available for testing. If "
 "`TESTING_MINIMAL` is `True`, then this is `True` by default."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:394
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:415
 msgid ":envvar:`HAS_DPF`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:394
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:415
 msgid "Tell Pytest that DPF should be tested."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:396
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:417
 msgid ":envvar:`DISTRIBUTED_MODE`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:396
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:417
 msgid "`SMP`/`DMP`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:396
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:417
 msgid "`SMP`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:396
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:417
 msgid "Tell Pytest that MAPDL is running a given distributed mode."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:398
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:419
 msgid ":envvar:`SUPPORT_PLOTTING`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:398
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:419
 msgid "Tell Pytest that the machine supports plotting (it has a display)."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:400
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:421
 msgid ":envvar:`TEST_DPF_BACKEND`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:400
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:421
 msgid "`Yes`/`No`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:400
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:421
 msgid "`NO`"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:400
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:421
 msgid ""
 "Tell Pytest that the module `Result` with DPF backend should be tested."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:403
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:424
 msgid ""
 "Additionally, you can use any :ref:`ref_environment_variables` like the "
 ":envvar:`PYMAPDL_MAPDL_EXEC` and :envvar:`PYMAPDL_MAPDL_VERSION` environment"
@@ -1259,102 +1285,102 @@ msgid ""
 "(if multiple versions of MAPDL are installed)."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:409
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:430
 msgid "Running CI-like tests with tox docker envs"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:411
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:432
 msgid ""
 "The project provides tox environments that start Docker services, build "
 "images if necessary, and run the test matrix similarly to the CI pipeline. "
 "These are useful for reproducing CI behavior locally."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:415
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:436
 msgid "Common tox envs and quick explanation:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:417
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:438
 msgid "**Run MAPDL containers**:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:419
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:440
 msgid ""
 "``docker-run-mapdl``: Start a MAPDL Docker container (background). Useful to"
 " start MAPDL and connect local services to it (that is, ``pytest`` which "
 "requires a running container)."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:422
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:443
 msgid ""
 "``docker-run-mapdl-dpf``: Start MAPDL and DPF containers required for DPF-"
 "enabled tests."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:424
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:445
 msgid ""
 "``docker-stop-mapdl``: Stop and remove MAPDL containers started by ``docker-"
 "run-mapdl``."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:426
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:447
 msgid ""
 "``docker-stop-mapdl-dpf``: Stop and remove MAPDL+DPF containers started by "
 "``docker-run-mapdl-dpf``."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:429
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:450
 msgid "**Testing**:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:431
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:452
 msgid ""
 "``docker-test-local-build``: Rebuild the local-host Docker image (``local`` "
 "profile) without running tests."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:433
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:454
 msgid ""
 "``docker-test-remote-build``: Rebuild the remote-host Docker image "
 "(``remote`` profile) without running tests."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:435
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:456
 msgid ""
 "``docker-test-local``: Run tests using local Docker images/containers (CI-"
 "like behavior on your machine)."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:437
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:458
 msgid ""
 "``docker-test-remote``: Run tests against remote images/environment (mirrors"
 " CI environment closely)."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:440
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:461
 msgid "Typical usage:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:456
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:477
 msgid "Note about uv/uvx"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:458
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:479
 msgid ""
 "The repository's CI uses the uvx wrapper to run tox inside the pinned "
 "virtual environment. Developers are encouraged to use uv or uvx too. Example"
 " (CI-like remote test run):"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:465
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:486
 msgid "Or for local runs:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:472
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:493
 msgid "Environment variable files"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:474
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:495
 msgid ""
 "Required environment variables for the tox Docker envs are provided in "
 "``docker/run/example.env`` and ``docker/testing/example.env``. Copy each "
@@ -1364,33 +1390,33 @@ msgid ""
 "``.env`` files when present."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:479
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:500
 msgid "Windows PowerShell example:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:485
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:506
 msgid "Environment variables that influence behaviour:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:487
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:508
 msgid ""
 ":envvar:`PYMAPDL_START_INSTANCE`: When True, tox envs start MAPDL/Dpf "
 "containers; set to False to reuse existing instances."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:488
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:509
 msgid ""
 ":envvar:`PYMAPDL_PORT` / :envvar:`PYMAPDL_IP`: Connection address/port used "
 "by tests."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:489
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:510
 msgid ""
 ":envvar:`TOX_TEST_MODE`: \"local\" or \"remote\" to select the test/build "
 "flow used by the tox envs."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:492
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:513
 msgid ""
 "The tox docker envs are intended to mirror CI steps. Ensure Docker is "
 "running and you have sufficient permissions. For long-running or repeated "
@@ -1398,11 +1424,11 @@ msgid ""
 " later with ``docker-stop-mapdl`` to reduce rebuild time."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:497
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:518
 msgid "Continuous integration and continuous deployment"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:499
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:520
 msgid ""
 "Unit tests and integration tests are part of continuous integration (CI). "
 "The automation of testing, monitoring, and deployment of newly added code "
@@ -1410,11 +1436,11 @@ msgid ""
 "comprehensive CI/CD approach."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:514
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:535
 msgid "Example"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:516
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:537
 msgid ""
 "The `test_component.py <pymapdl_test_component_>`_ file contains the unit "
 "tests and integration tests for the :class:`ComponentManager "
@@ -1422,21 +1448,21 @@ msgid ""
 "some of the many in the `test directory <pymapdl_tests_>`_."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:521
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:542
 msgid "Here are some examples of how you use ``pytest``:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:551
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:572
 msgid ""
 "For further ``pytest`` configuration details, see the `pytest documentation "
 "<pytest_>`_."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:555
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:576
 msgid "Code coverage"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:557
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:578
 msgid ""
 "To verify that all code is properly tested, you must ensure that every piece"
 " of code is used (covered) in at least one unit test. In this repository, "
@@ -1446,71 +1472,71 @@ msgid ""
 " merge code changes."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:569
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:590
 msgid "Coverage example"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:571
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:592
 msgid "To show how the coverage works, assume that you have this library:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:574
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:595
 msgid "**Awesome library**"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:588
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:609
 msgid "**Tests**"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:590
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:611
 msgid "You can opt to run the tests with this configuration:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:600
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:621
 msgid ""
 "Or, if a method is a bit more complex, you can split the case in different "
 "tests:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:616
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:637
 msgid ""
 "While the code coverage in either case is 100% for the function, the second "
 "case is more useful for debugging the function."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:619
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:640
 msgid ""
 "You can also use `parametrize (pytest.mark.parametrize) "
 "<pytest_parametrize_>`_ to make the code more readable, and easier to reuse."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:639
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:660
 msgid "For further explanations, see the `pytest documentation <pytest_>`_ ."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:642
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:663
 msgid "Code style"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:644
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:665
 msgid ""
 "PyMAPDL follows the PEP8 standard as outlined in the `PyAnsys Development "
 "Guide <dev_guide_pyansys_>`_ and implements style checking using `pre-commit"
 " <precommit_>`_."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:648
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:669
 msgid ""
 "To ensure your code meets minimum code styling standards, run these "
 "commands:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:655
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:676
 msgid ""
 "You can also install this as a pre-commit hook by running this command:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:661
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:682
 msgid ""
 "Since you have installed ``pre-commit`` as a hook, ``git`` automatically "
 "runs these hooks before committing, failing if it find any format issues and"
@@ -1519,13 +1545,13 @@ msgid ""
 "commit successfully."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:683
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:704
 msgid ""
 "This way, it's not possible for you to push code that fails the style "
 "checks. For example:"
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:706
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:727
 msgid ""
 "First time you run ``pre-commit`` (using ``git commit`` or ``pre-commit``), "
 "the command might take a bit of time (2-3 minutes) to download the specified"
@@ -1533,7 +1559,7 @@ msgid ""
 "should take seconds."
 msgstr ""
 
-#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:710
+#: ../../pymapdl/doc/source/getting_started/develop_pymapdl.rst:731
 msgid ""
 "``pre-commit`` hooks can also be updated, added or removed. For more "
 "information, visit `pre-commit <precommit_>`_ website."
